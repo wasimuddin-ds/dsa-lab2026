@@ -2,7 +2,7 @@
 #include <stdlib.h>
 #include <string.h>
 
-typedef struct BSTNode {
+typedef struct BSTNode1 {
     int key;
     char info[100];
     struct BSTNode *left;
